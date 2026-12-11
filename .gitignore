@@ -1,0 +1,10 @@
+# Patient data and anything derived from it: never commit
+data/
+outputs/
+*.zip
+*.mp4
+transcript_raw.txt
+screenshots/
+.venv/
+__pycache__/
+slides/
